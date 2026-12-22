@@ -7,7 +7,7 @@ use MarcXmlExport\Exporter\Exporter;
 
 class ExporterFactory implements FactoryInterface
 {
-    public function __invoke(ContainerInterface $serviceLocator, $requestedName, array $options = null)
+    public function __invoke(ContainerInterface $serviceLocator, $requestedName, ?array $options = null)
     {
         $api = $serviceLocator->get('Omeka\ApiManager');
         $mappingManager = $serviceLocator->get('MarcXmlExport\Manager');
