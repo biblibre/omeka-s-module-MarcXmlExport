@@ -73,30 +73,30 @@ return [
                             ],
                         ],
                         'may_terminate' => true,
-                            'child_routes' => [
-                                'export' => [
-                                    'type' => 'Literal',
-                                    'options' => [
-                                        'route' => '/new',
-                                        'defaults' => [
-                                            '__NAMESPACE__' => 'MarcXmlExport\Controller\Admin',
-                                            'controller' => 'Index',
-                                            'action' => 'new',
-                                        ],
-                                    ],
-                                ],
-                                'save' => [
-                                    'type' => 'Literal',
-                                    'options' => [
-                                        'route' => '/save',
-                                        'defaults' => [
-                                            '__NAMESPACE__' => 'MarcXmlExport\Controller\Admin',
-                                            'controller' => 'Index',
-                                            'action' => 'save',
-                                        ],
+                        'child_routes' => [
+                            'export' => [
+                                'type' => 'Literal',
+                                'options' => [
+                                    'route' => '/new',
+                                    'defaults' => [
+                                        '__NAMESPACE__' => 'MarcXmlExport\Controller\Admin',
+                                        'controller' => 'Index',
+                                        'action' => 'new',
                                     ],
                                 ],
                             ],
+                            'save' => [
+                                'type' => 'Literal',
+                                'options' => [
+                                    'route' => '/save',
+                                    'defaults' => [
+                                        '__NAMESPACE__' => 'MarcXmlExport\Controller\Admin',
+                                        'controller' => 'Index',
+                                        'action' => 'save',
+                                    ],
+                                ],
+                            ],
+                        ],
                     ],
                 ],
             ],

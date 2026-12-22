@@ -53,10 +53,10 @@ class IndexController extends AbstractActionController
 
         $message = new Message(
             'Exporting in background (%sjob #%d%s)', // @translate
-                sprintf(
-                    '<a href="%s">',
-                    htmlspecialchars($this->url()->fromRoute('admin/id', ['controller' => 'job', 'id' => $job->getId()]))
-                ),
+            sprintf(
+                '<a href="%s">',
+                htmlspecialchars($this->url()->fromRoute('admin/id', ['controller' => 'job', 'id' => $job->getId()]))
+            ),
             $job->getId(),
             '</a>'
         );
